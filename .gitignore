@@ -5,3 +5,12 @@ desktop.ini
 *.temp
 *.swp
 *.bak
+
+# Local build/runtime caches and one-off diagnostics
+__pycache__/
+*.pyc
+tools/pylibs/
+.tmp-remote/
+tools/_*
+.dsh-write-test.txt
+dist/*-review.png
