@@ -1,0 +1,2046 @@
+{
+  "source": "Question maxima independently read from QP top-level part headings; MS pages are explicit matching question/part headings. These are physical PDF page indexes.",
+  "records": [
+    {
+      "paper": "9608_s15_21",
+      "maxQuestion": 5,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          4
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          5
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s15_22",
+      "maxQuestion": 5,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          4
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          5
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s15_23",
+      "maxQuestion": 5,
+      "questionPages": {
+        "2": [
+          4
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          7
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w15_21",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          6
+        ],
+        "7": [
+          7
+        ],
+        "8": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w15_22",
+      "maxQuestion": 7,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          6
+        ],
+        "6": [
+          7
+        ],
+        "7": [
+          8
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w15_23",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          3
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          6
+        ],
+        "7": [
+          7
+        ],
+        "8": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s16_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "4": [
+          10
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          5,
+          11,
+          12
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          13,
+          14
+        ],
+        "6": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "4": [
+          4
+        ],
+        "6": [
+          10
+        ]
+      }
+    },
+    {
+      "paper": "9608_s16_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "4": [
+          10
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          5,
+          11,
+          12
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          13,
+          14
+        ],
+        "6": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "4": [
+          4
+        ],
+        "6": [
+          10
+        ]
+      }
+    },
+    {
+      "paper": "9608_s16_23",
+      "maxQuestion": 6,
+      "questionPages": {
+        "4": [
+          10
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          7
+        ],
+        "6": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "4": [
+          4
+        ],
+        "6": [
+          9
+        ]
+      }
+    },
+    {
+      "paper": "9608_w16_21",
+      "maxQuestion": 5,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5,
+          11,
+          12
+        ],
+        "4": [
+          7,
+          12,
+          13
+        ],
+        "5": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w16_22",
+      "maxQuestion": 6,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          6
+        ],
+        "5": [
+          7
+        ],
+        "6": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w16_23",
+      "maxQuestion": 5,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5,
+          11,
+          12
+        ],
+        "4": [
+          7,
+          12,
+          13
+        ],
+        "5": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s17_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "4": [
+          7
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "6": [
+          6,
+          7
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s17_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "4": [
+          7
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          5,
+          6
+        ],
+        "6": [
+          7,
+          8
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s17_23",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "4": [
+          7
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "4": [
+          4
+        ],
+        "6": [
+          6,
+          7
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w17_21",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "3": [
+          6
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          6,
+          7,
+          8
+        ],
+        "4": [
+          8
+        ],
+        "5": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w17_22",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          2
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2,
+          3
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          4
+        ],
+        "4": [
+          6,
+          7
+        ],
+        "5": [
+          8
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "3": [
+          4
+        ],
+        "5": [
+          8
+        ]
+      }
+    },
+    {
+      "paper": "9608_w17_23",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "3": [
+          6
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          6,
+          7,
+          8
+        ],
+        "4": [
+          8
+        ],
+        "5": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s18_21",
+      "maxQuestion": 7,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "4": [
+          8
+        ],
+        "6": [
+          12
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          3,
+          4
+        ],
+        "4": [
+          7
+        ],
+        "5": [
+          7,
+          8
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "7": [
+          10
+        ]
+      }
+    },
+    {
+      "paper": "9608_s18_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "6": [
+          14
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          8,
+          9,
+          10
+        ],
+        "6": [
+          11,
+          12
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s18_23",
+      "maxQuestion": 7,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "6": [
+          12
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          5
+        ],
+        "5": [
+          7,
+          8
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "7": [
+          10
+        ]
+      }
+    },
+    {
+      "paper": "9608_w18_21",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "3": [
+          8
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "5": [
+          9
+        ]
+      }
+    },
+    {
+      "paper": "9608_w18_22",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "3": [
+          8
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          6,
+          7,
+          8
+        ],
+        "5": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "5": [
+          9
+        ]
+      }
+    },
+    {
+      "paper": "9608_w18_23",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          3
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5,
+          6
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7,
+          8,
+          9
+        ],
+        "5": [
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)",
+      "standaloneQuestionPages": {
+        "5": [
+          10
+        ]
+      }
+    },
+    {
+      "paper": "9608_s19_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ],
+        "5": [
+          12
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3,
+          4
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          6,
+          7
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s19_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          6,
+          7
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s19_23",
+      "maxQuestion": 6,
+      "questionPages": {
+        "2": [
+          5
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3,
+          4
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7
+        ],
+        "5": [
+          7,
+          8
+        ],
+        "6": [
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w19_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "2": [
+          5
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3,
+          4,
+          5
+        ],
+        "2": [
+          6
+        ],
+        "4": [
+          8
+        ],
+        "5": [
+          9,
+          10
+        ],
+        "6": [
+          11,
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w19_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "2": [
+          5
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3,
+          4
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          6,
+          7
+        ],
+        "6": [
+          8,
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_w19_23",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          5
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "4": [
+          5,
+          6,
+          7
+        ],
+        "6": [
+          8,
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s20_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          8
+        ],
+        "4": [
+          12
+        ],
+        "5": [
+          14
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          6,
+          7
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          9
+        ],
+        "6": [
+          10,
+          11,
+          12
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s20_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "4": [
+          8
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "4": [
+          7
+        ],
+        "5": [
+          8,
+          9
+        ],
+        "6": [
+          10,
+          11
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s20_23",
+      "maxQuestion": 5,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          7
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          3,
+          4
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s21_21",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          8
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          8,
+          9
+        ],
+        "6": [
+          9,
+          10,
+          11
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s21_22",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          3
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          8
+        ],
+        "5": [
+          10
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4,
+          5
+        ],
+        "2": [
+          5,
+          6
+        ],
+        "3": [
+          7,
+          8
+        ],
+        "4": [
+          8,
+          9
+        ],
+        "5": [
+          9,
+          10
+        ],
+        "6": [
+          11,
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9608_s21_23",
+      "maxQuestion": 6,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          3,
+          4
+        ],
+        "3": [
+          4,
+          5,
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          9,
+          10
+        ],
+        "6": [
+          11,
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w22_21",
+      "maxQuestion": 8,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "4": [
+          6
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "4": [
+          5
+        ],
+        "6": [
+          6,
+          7
+        ],
+        "7": [
+          8,
+          9
+        ],
+        "8": [
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w22_22",
+      "maxQuestion": 7,
+      "questionPages": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "6": [
+          12
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "6": [
+          9,
+          10
+        ],
+        "7": [
+          11,
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w22_23",
+      "maxQuestion": 7,
+      "questionPages": {
+        "4": [
+          6
+        ],
+        "5": [
+          7
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          3,
+          4
+        ],
+        "4": [
+          4,
+          5
+        ],
+        "5": [
+          5,
+          6
+        ],
+        "6": [
+          6,
+          7
+        ],
+        "7": [
+          8,
+          9
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_s23_21",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          4
+        ],
+        "3": [
+          5
+        ],
+        "5": [
+          6,
+          7
+        ],
+        "7": [
+          8
+        ],
+        "8": [
+          9,
+          10,
+          11
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_s23_22",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          3,
+          4
+        ],
+        "3": [
+          4
+        ],
+        "5": [
+          5,
+          6
+        ],
+        "7": [
+          9,
+          10
+        ],
+        "8": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_s23_23",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          3
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          4
+        ],
+        "5": [
+          5
+        ],
+        "6": [
+          6
+        ],
+        "7": [
+          6,
+          7
+        ],
+        "8": [
+          8,
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w23_21",
+      "maxQuestion": 8,
+      "questionPages": {
+        "2": [
+          3
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          6
+        ],
+        "5": [
+          7
+        ],
+        "6": [
+          7,
+          8
+        ],
+        "8": [
+          9,
+          10
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w23_22",
+      "maxQuestion": 8,
+      "questionPages": {
+        "6": [
+          12
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          10
+        ],
+        "8": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_w23_23",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          6
+        ],
+        "4": [
+          7
+        ],
+        "7": [
+          9
+        ],
+        "8": [
+          10,
+          11
+        ]
+      },
+      "questionCountSource": "p2-data paper metadata (question paper indexing)"
+    },
+    {
+      "paper": "9618_s24_21",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          6
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          9,
+          10
+        ],
+        "8": [
+          11,
+          12
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s24_22",
+      "maxQuestion": 8,
+      "questionPages": {
+        "1": [
+          2
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5,
+          6
+        ],
+        "3": [
+          6,
+          7
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          10
+        ],
+        "8": [
+          10,
+          11,
+          12
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s24_23",
+      "maxQuestion": 8,
+      "questionPages": {
+        "2": [
+          4
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          4,
+          5
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          7
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9,
+          10
+        ],
+        "7": [
+          11
+        ],
+        "8": [
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w24_21",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "3": [
+          5,
+          6
+        ],
+        "4": [
+          7,
+          8
+        ],
+        "5": [
+          9
+        ],
+        "6": [
+          9,
+          10
+        ],
+        "7": [
+          11
+        ],
+        "8": [
+          12,
+          13
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w24_22",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5,
+          6
+        ],
+        "3": [
+          6
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          9
+        ],
+        "7": [
+          10
+        ],
+        "8": [
+          11,
+          12
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w24_23",
+      "maxQuestion": 8,
+      "questionPages": {
+        "1": [
+          2
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          4
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          5,
+          6,
+          7
+        ],
+        "4": [
+          7,
+          8,
+          9
+        ],
+        "5": [
+          9
+        ],
+        "7": [
+          11,
+          12
+        ],
+        "8": [
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s25_21",
+      "maxQuestion": 7,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6
+        ],
+        "2": [
+          7
+        ],
+        "4": [
+          9
+        ],
+        "6": [
+          10,
+          11
+        ],
+        "7": [
+          12,
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s25_22",
+      "maxQuestion": 7,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6,
+          7
+        ],
+        "2": [
+          8
+        ],
+        "5": [
+          11,
+          12,
+          13
+        ],
+        "6": [
+          14,
+          15
+        ],
+        "7": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s25_23",
+      "maxQuestion": 7,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6,
+          7
+        ],
+        "2": [
+          7,
+          8
+        ],
+        "4": [
+          9,
+          10
+        ],
+        "6": [
+          11
+        ],
+        "7": [
+          12,
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w25_21",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6
+        ],
+        "3": [
+          9
+        ],
+        "4": [
+          10,
+          11,
+          12
+        ],
+        "5": [
+          12
+        ],
+        "6": [
+          12,
+          13,
+          14
+        ],
+        "7": [
+          15,
+          16
+        ],
+        "8": [
+          17,
+          18,
+          19
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w25_22",
+      "maxQuestion": 8,
+      "questionPages": {
+        "1": [
+          2
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          5
+        ],
+        "3": [
+          8
+        ],
+        "4": [
+          9
+        ],
+        "5": [
+          10
+        ],
+        "7": [
+          12
+        ],
+        "8": [
+          13,
+          14,
+          15
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_w25_23",
+      "maxQuestion": 8,
+      "questionPages": {
+        "2": [
+          4
+        ]
+      },
+      "markSchemeHeadingPages": {
+        "1": [
+          6
+        ],
+        "2": [
+          7
+        ],
+        "5": [
+          11
+        ],
+        "6": [
+          11,
+          12,
+          13
+        ],
+        "7": [
+          14,
+          15
+        ],
+        "8": [
+          16,
+          17
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s26_21",
+      "maxQuestion": 9,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6
+        ],
+        "2": [
+          6
+        ],
+        "3": [
+          6,
+          7
+        ],
+        "5": [
+          8
+        ],
+        "6": [
+          8,
+          9,
+          10
+        ],
+        "7": [
+          10,
+          11,
+          12
+        ],
+        "8": [
+          12
+        ],
+        "9": [
+          12,
+          13,
+          14
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s26_22",
+      "maxQuestion": 6,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "2": [
+          10,
+          11
+        ],
+        "4": [
+          12,
+          13
+        ],
+        "5": [
+          14,
+          15
+        ],
+        "6": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    },
+    {
+      "paper": "9618_s26_23",
+      "maxQuestion": 8,
+      "questionPages": {},
+      "markSchemeHeadingPages": {
+        "1": [
+          6
+        ],
+        "2": [
+          6
+        ],
+        "3": [
+          6,
+          7
+        ],
+        "5": [
+          8,
+          9
+        ],
+        "6": [
+          10,
+          11
+        ],
+        "7": [
+          11,
+          12
+        ],
+        "8": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "questionCountSource": "Mark scheme top-level question headings, including no-part terminal questions"
+    }
+  ]
+}
